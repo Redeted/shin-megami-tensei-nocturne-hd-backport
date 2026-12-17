@@ -913,7 +913,9 @@ def convert_file(path, idx, lang, stats, rel=None):
                     continue
                 d['new_pages'] = build_msg_pages(d['pages'], seg) if d['kind'] == 'msg' else build_sel_pages(d['pages'], seg)
         sp = c['speaker']
-        if g[0]['speaker'] and '[' not in g[0]['speaker'] and sp and sp not in ('NULL',) and not is_placeholder(sp, lang):
+        # a numeric PS2 speaker is a variable one (the game fills in e.g. Pixie's name); HD writes it '<V0>'
+        if (g[0]['speaker'] and '[' not in g[0]['speaker'] and not g[0]['speaker'].isdigit()
+                and sp and sp not in ('NULL',) and not re.fullmatch(r'<V\d+>', sp) and not is_placeholder(sp, lang)):
             g[0]['new_speaker'] = C.msg(to_ascii(sp).replace('[', '(').replace(']', ')'))
         stats['replaced'] += 1
         changed = True
