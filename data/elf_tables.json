@@ -1,0 +1,1113 @@
+[
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2285992,
+  "count": 1,
+  "row0": 3,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2285996,
+  "count": 1,
+  "row0": 4,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286000,
+  "count": 1,
+  "row0": 5,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286004,
+  "count": 1,
+  "row0": 6,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286008,
+  "count": 1,
+  "row0": 15,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286012,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286016,
+  "count": 1,
+  "row0": 17,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286024,
+  "count": 1,
+  "row0": 7,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286028,
+  "count": 1,
+  "row0": 8,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286032,
+  "count": 1,
+  "row0": 9,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286036,
+  "count": 1,
+  "row0": 10,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286040,
+  "count": 1,
+  "row0": 11,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286044,
+  "count": 1,
+  "row0": 12,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286048,
+  "count": 1,
+  "row0": 13,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2286052,
+  "count": 1,
+  "row0": 17,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2289168,
+  "count": 1,
+  "row0": 0,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2289172,
+  "count": 1,
+  "row0": 1,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2289176,
+  "count": 1,
+  "row0": 2,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2295360,
+  "count": 1,
+  "row0": 50,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2295364,
+  "count": 1,
+  "row0": 51,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2295368,
+  "count": 1,
+  "row0": 52,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2295372,
+  "count": 1,
+  "row0": 53,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2296464,
+  "count": 1,
+  "row0": 48,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2296468,
+  "count": 1,
+  "row0": 49,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299336,
+  "count": 1,
+  "row0": 31,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299340,
+  "count": 1,
+  "row0": 32,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299344,
+  "count": 1,
+  "row0": 33,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299348,
+  "count": 1,
+  "row0": 5,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299352,
+  "count": 1,
+  "row0": 35,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299600,
+  "count": 6,
+  "row0": 41,
+  "exact": 4,
+  "score": 0.83
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299624,
+  "count": 1,
+  "row0": 47,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299632,
+  "count": 1,
+  "row0": 36,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299636,
+  "count": 1,
+  "row0": 37,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299640,
+  "count": 1,
+  "row0": 38,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299644,
+  "count": 1,
+  "row0": 39,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299648,
+  "count": 1,
+  "row0": 40,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2299920,
+  "count": 14,
+  "row0": 54,
+  "exact": 10,
+  "score": 0.81
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2300152,
+  "count": 12,
+  "row0": 16,
+  "exact": 5,
+  "score": 0.58
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2300432,
+  "count": 1,
+  "row0": 15,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "FACILITY"
+ },
+ {
+  "asset": "common_en:FACILITY_EN",
+  "ptr_off": 2300436,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:ETC_EN",
+  "ptr_off": 2375632,
+  "count": 1,
+  "row0": 13,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "TITLE",
+  "line": 0
+ },
+ {
+  "asset": "common_en:ETC_EN",
+  "ptr_off": 2375636,
+  "count": 1,
+  "row0": 13,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "TITLE",
+  "line": 1
+ },
+ {
+  "asset": "common_steam_en:ETC_STEAM_EN",
+  "ptr_off": 2375640,
+  "count": 1,
+  "row0": 0,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "TITLE",
+  "line": 0
+ },
+ {
+  "asset": "common_steam_en:ETC_STEAM_EN",
+  "ptr_off": 2375644,
+  "count": 1,
+  "row0": 0,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "TITLE",
+  "line": 1
+ },
+ {
+  "asset": "common_en:ETC_EN",
+  "ptr_off": 2375648,
+  "count": 1,
+  "row0": 14,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "TITLE",
+  "line": 0
+ },
+ {
+  "asset": "common_en:ETC_EN",
+  "ptr_off": 2375652,
+  "count": 1,
+  "row0": 14,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "TITLE",
+  "line": 1
+ },
+ {
+  "asset": "common_en:ETC_EN",
+  "ptr_off": 2375672,
+  "count": 1,
+  "row0": 10,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "MODESEL",
+  "line": 0,
+  "nlines": 1
+ },
+ {
+  "asset": "common_en:ETC_EN",
+  "ptr_off": 2375688,
+  "count": 1,
+  "row0": 11,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "MODESEL",
+  "line": 0,
+  "nlines": 3
+ },
+ {
+  "asset": "common_en:ETC_EN",
+  "ptr_off": 2375692,
+  "count": 1,
+  "row0": 11,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "MODESEL",
+  "line": 1,
+  "nlines": 3
+ },
+ {
+  "asset": "common_en:ETC_EN",
+  "ptr_off": 2375696,
+  "count": 1,
+  "row0": 11,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "MODESEL",
+  "line": 2,
+  "nlines": 3
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2379528,
+  "count": 6,
+  "row0": 35,
+  "exact": 5,
+  "score": 0.98
+ },
+ {
+  "asset": "common_steam_en:CAMP_STEAM_EN",
+  "ptr_off": 2379552,
+  "count": 1,
+  "row0": 0,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CAMP"
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2379560,
+  "count": 1,
+  "row0": 22,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2379564,
+  "count": 1,
+  "row0": 23,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2379568,
+  "count": 1,
+  "row0": 24,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2379572,
+  "count": 1,
+  "row0": 25,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2379576,
+  "count": 1,
+  "row0": 32,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2379580,
+  "count": 1,
+  "row0": 33,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2379584,
+  "count": 1,
+  "row0": 34,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2379592,
+  "count": 1,
+  "row0": 0,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2379596,
+  "count": 1,
+  "row0": 1,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2387456,
+  "count": 17,
+  "row0": 5,
+  "exact": 12,
+  "score": 0.91
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2387528,
+  "count": 1,
+  "row0": 2,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2387532,
+  "count": 1,
+  "row0": 3,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2387536,
+  "count": 1,
+  "row0": 4,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2401160,
+  "count": 1,
+  "row0": 26,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CAMP"
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2401164,
+  "count": 1,
+  "row0": 27,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CAMP"
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2401168,
+  "count": 1,
+  "row0": 28,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CAMP"
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2401172,
+  "count": 1,
+  "row0": 29,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CAMP"
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2401176,
+  "count": 1,
+  "row0": 30,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CAMP"
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 2401180,
+  "count": 1,
+  "row0": 31,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CAMP"
+ },
+ {
+  "asset": "common_en:DEVIL_EN",
+  "ptr_off": 3048232,
+  "count": 362,
+  "row0": 0,
+  "exact": 252,
+  "score": 0.94
+ },
+ {
+  "asset": "common_en:AISYO_EN",
+  "ptr_off": 3049680,
+  "count": 23,
+  "row0": 316,
+  "exact": 23,
+  "score": 1.0
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049776,
+  "count": 40,
+  "row0": 16,
+  "exact": 39,
+  "score": 0.99
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049936,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049940,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049944,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049948,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049952,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049956,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049960,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049964,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049968,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049972,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049976,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049980,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049984,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049988,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049992,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3049996,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3050000,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3050004,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3050008,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3050012,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3050016,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3050020,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3050024,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3050028,
+  "count": 1,
+  "row0": 16,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RACE_EN",
+  "ptr_off": 3050032,
+  "count": 16,
+  "row0": 0,
+  "exact": 16,
+  "score": 1.0
+ },
+ {
+  "asset": "common_en:AISYO_EN",
+  "ptr_off": 3050096,
+  "count": 448,
+  "row0": 0,
+  "exact": 167,
+  "score": 0.9
+ },
+ {
+  "asset": "common_en:ITEM_EN",
+  "ptr_off": 3051888,
+  "count": 145,
+  "row0": 0,
+  "exact": 116,
+  "score": 0.85
+ },
+ {
+  "asset": "common_en:AISYO_EN",
+  "ptr_off": 3052468,
+  "count": 15,
+  "row0": 276,
+  "exact": 15,
+  "score": 1.0
+ },
+ {
+  "asset": "common_en:SKILL_EN",
+  "ptr_off": 3052528,
+  "count": 500,
+  "row0": 0,
+  "exact": 325,
+  "score": 0.97
+ },
+ {
+  "asset": "battle_en:MISCACTION_EN",
+  "ptr_off": 3054576,
+  "count": 14,
+  "row0": 0,
+  "exact": 14,
+  "score": 1.0
+ },
+ {
+  "asset": "common_en:HEARTS_EN",
+  "ptr_off": 3054640,
+  "count": 26,
+  "row0": 0,
+  "exact": 26,
+  "score": 1.0
+ },
+ {
+  "asset": "common_en:SKILL_EN",
+  "ptr_off": 3126960,
+  "count": 1,
+  "row0": 182,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:GUIDE_EN",
+  "ptr_off": 3126980,
+  "count": 1,
+  "row0": 29,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CAMP_EN",
+  "ptr_off": 3127048,
+  "count": 1,
+  "row0": 36,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:SKILL_EN",
+  "ptr_off": 4134744,
+  "count": 1,
+  "row0": 182,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:GUIDE_EN",
+  "ptr_off": 4134764,
+  "count": 1,
+  "row0": 29,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:CONFIG_EN",
+  "ptr_off": 4366120,
+  "count": 1,
+  "row0": 0,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CONFIG"
+ },
+ {
+  "asset": "common_en:CONFIG_EN",
+  "ptr_off": 4366128,
+  "count": 1,
+  "row0": 1,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CONFIG"
+ },
+ {
+  "asset": "common_en:CONFIG_EN",
+  "ptr_off": 4366136,
+  "count": 1,
+  "row0": 2,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CONFIG"
+ },
+ {
+  "asset": "common_en:CONFIG_EN",
+  "ptr_off": 4366144,
+  "count": 1,
+  "row0": 3,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "CONFIG"
+ },
+ {
+  "asset": "battle_en:MISCACTION_EN",
+  "ptr_off": 4370388,
+  "count": 1,
+  "row0": 6,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:SKILL_EN",
+  "ptr_off": 4482608,
+  "count": 1,
+  "row0": 28,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:RESULT2_MES_DATA_EN",
+  "ptr_off": 4495352,
+  "count": 1,
+  "row0": 2,
+  "exact": 1,
+  "score": 1.0,
+  "single": true
+ },
+ {
+  "asset": "common_en:ETC_EN",
+  "ptr_off": 4495356,
+  "count": 1,
+  "row0": 3,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "NAMEYN"
+ },
+ {
+  "asset": "common_en:ETC_EN",
+  "ptr_off": 4495360,
+  "count": 1,
+  "row0": 4,
+  "exact": 1,
+  "score": 1.0,
+  "single": true,
+  "key": "NAMEYN"
+ }
+]

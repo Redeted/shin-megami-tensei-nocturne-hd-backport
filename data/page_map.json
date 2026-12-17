@@ -1,0 +1,223 @@
+{
+ "event/e610/e618/scr/e618.bf.msg": {
+  "MSG_060_1": {
+   "0": "E618|E618_L0004",
+   "1": "E618|E618_L0005"
+  }
+ },
+ "event/e610/e619/scr/e619.bf.msg": {
+  "MSG_HIJIRI_050_3": {
+   "0": "E015M|F015_L0022"
+  }
+ },
+ "event/e630/e634/scr/e634.bf.msg": {
+  "MSG_110": {
+   "1": "E634|E634_L0051"
+  }
+ },
+ "event/e710/e713/scr/e713.bf.msg": {
+  "MSG_009": {
+   "2": "E713|E713_L0018"
+  }
+ },
+ "fld/f/f014/f014.bf.msg": {
+  "KAGIKOWARE": {
+   "0": "E015M|F015_L0000"
+  },
+  "EREKOWARE": {
+   "0": "RESULT2_MES_DATA|MES_DATA_L0050"
+  },
+  "SINENROB": {
+   "0": "E015M|F015_L0009",
+   "1": "E015M|F015_L0010"
+  },
+  "SINEN_ODO": {
+   "1": "E015M|F015_L0012"
+  },
+  "KAISETU": {
+   "0": "E015M|F015_L0014",
+   "1": "E015M|F015_L0015"
+  },
+  "IDCARDGET_YES": {
+   "0": "E014|F014_L0182"
+  },
+  "BOSSMAEFNASI": {
+   "0": "E015M|F015_L0116"
+  },
+  "IRIGUTI_YES": {
+   "0": "E015M|F015_L0132"
+  },
+  "HOGYOKU1_GET": {
+   "0": "E015M|F015_L0160"
+  },
+  "DROP2_GET": {
+   "0": "E015M|F015_L0159"
+  },
+  "SEKYU2A": {
+   "0": "E014|F014_L0111",
+   "1": "E015M|F015_L0186"
+  },
+  "OKUJOU1": {
+   "1": "E014INF|F014INF_L0008"
+  },
+  "CHIAKI_1F": {
+   "7": "E014|F014_L0155",
+   "8": "E014|F014_L0156"
+  },
+  "ISAMU_2F4": {
+   "0": "E014|F014_L0172"
+  }
+ },
+ "fld/f/f015/f015.bf.msg": {
+  "F015_SINEN02_01HEAD": {
+   "0": "E015INF|F015INF_L0039",
+   "1": "E015INF|F015INF_L0040",
+   "2": "E015INF|F015INF_L0041",
+   "3": "E015INF|F015INF_L0042",
+   "4": "E015INF|F015INF_L0043",
+   "5": "E015INF|F015INF_L0038"
+  },
+  "F015_SINEN14": {
+   "0": "E015INF|F015INF_L0026"
+  }
+ },
+ "fld/f/f016/f016.bf.msg": {
+  "LUS_02": {
+   "0": "E019INF|F019INF_L0013"
+  },
+  "END_HIPIKU2": {
+   "1": "BOY_FLOW|BOY_FLOW_L0139"
+  }
+ },
+ "fld/f/f017/f017.bf.msg": {
+  "F017_SINEN_04": {
+   "1": "E017INF|F017INF_L0119"
+  },
+  "F017_SINEN_07": {
+   "0": "E017INF|F017INF_L0121"
+  },
+  "F017_DEVIL01_03": {
+   "1": "E017INF|F017INF_L0036"
+  },
+  "F017_DEVIL02_01": {
+   "0": "OLDWOMAN_FLOW|OLDWOMAN_FLOW_L0355"
+  },
+  "F017_DEVIL02_03": {
+   "0": "OLDWOMAN_FLOW|OLDWOMAN_FLOW_L0355"
+  }
+ },
+ "fld/f/f020/f020.bf.msg": {
+  "F20_AREA01_MOBAHN1": {
+   "0": "E012|F012_L0008",
+   "1": "E012|F012_L0009",
+   "3": "E012|F012_L0011"
+  },
+  "BOSS04": {
+   "0": "E037|F037_L0012"
+  },
+  "SYOKERA01": {
+   "1": "E035INF|F035INF_L0028"
+  },
+  "SYOKERA03": {
+   "1": "E035INF|F035INF_L0028"
+  }
+ },
+ "fld/f/f023/f023.bf.msg": {
+  "F023_DEVIL_TARM_01_NO": {
+   "0": "E023|F023_L0029",
+   "1": "E023|F023_L0030"
+  },
+  "F023_DEVIL_TARM_01_NO02": {
+   "0": "E023|F023_L0031",
+   "1": "E023|F023_L0032"
+  }
+ },
+ "fld/f/f041/f041.bf.msg": {
+  "F041_AREA18_SINEN_X02_NO": {
+   "0": "E041|F041_L0075"
+  },
+  "F041_AREA18_SINEN_X02_NO_2": {
+   "0": "E041|F041_L0078"
+  },
+  "F041_AREA18_SINEN_X02_YE_3": {
+   "0": "E041|F041_L0080"
+  },
+  "F041_AREA9_SINEN_KAMARA0": {
+   "0": "E041|F041_L0083",
+   "1": "E041|F041_L0084"
+  },
+  "F041_AREA9_SINEN_KAMARA0_2": {
+   "0": "E041|F041_L0085",
+   "1": "E041|F041_L0086"
+  },
+  "F041_AREA9_SINEN_KAMARA__4": {
+   "0": "E041|F041_L0160",
+   "1": "E041|F041_L0130",
+   "2": "E041|F041_L0131"
+  },
+  "F041_AREA9_KUROJAKU_KAIH_2": {
+   "1": "E041INF|F041INF_L0077"
+  },
+  "F041_AREA9_KUROJAKU_NOMO": {
+   "1": "E041|F041_L0073"
+  }
+ },
+ "pb/pbmsg.bf.msg": {
+  "pb_mes_01": {
+   "0": "PBMESSAGE|PBMESSAGE_L0000",
+   "1": "PBMESSAGE|PBMESSAGE_L0001",
+   "2": "PBMESSAGE|PBMESSAGE_L0002"
+  },
+  "pb_mes_06": {
+   "0": "PBMESSAGE|PBMESSAGE_L0003"
+  },
+  "pb_mes_11": {
+   "0": "PBMESSAGE|PBMESSAGE_L0004"
+  },
+  "pb_mes_16": {
+   "0": "PBMESSAGE|PBMESSAGE_L0005"
+  },
+  "pb_mes_20": {
+   "0": "PBMESSAGE|PBMESSAGE_L0006"
+  },
+  "pb_mes_end": {
+   "0": "PBMESSAGE|PBMESSAGE_L0007"
+  },
+  "pb_sel01": {
+   "0": "PBMESSAGE|PBMESSAGE_L0008#0",
+   "1": "PBMESSAGE|PBMESSAGE_L0008#1"
+  }
+ },
+ "fld/f/f042/f042.bf.msg": {
+  "F041_AREA9_KUROJAKU_KAIH_2": {
+   "1": "E041INF|F041INF_L0077"
+  },
+  "F041_AREA9_KUROJAKU_NOMO": {
+   "1": "E041|F041_L0073"
+  }
+ },
+ "fld/f/f043/f043.bf.msg": {
+  "F041_AREA9_KUROJAKU_KAIH_2": {
+   "1": "E041INF|F041INF_L0077"
+  },
+  "F041_AREA9_KUROJAKU_NOMO": {
+   "1": "E041|F041_L0073"
+  }
+ },
+ "fld/f/f044/f044.bf.msg": {
+  "F041_AREA9_KUROJAKU_KAIH_2": {
+   "1": "E041INF|F041INF_L0077"
+  },
+  "F041_AREA9_KUROJAKU_NOMO": {
+   "1": "E041|F041_L0073"
+  }
+ },
+ "fld/f/f045/f045.bf.msg": {
+  "F041_AREA9_KUROJAKU_KAIH_2": {
+   "1": "E041INF|F041INF_L0077"
+  },
+  "F041_AREA9_KUROJAKU_NOMO": {
+   "1": "E041|F041_L0073"
+  }
+ }
+}

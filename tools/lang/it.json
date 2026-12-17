@@ -1,0 +1,610 @@
+{
+ "pages": {
+  "event/e610/e619/scr/e619.bf.msg": {
+   "MSG_HIJIRI_050_2": {
+    "0": "Se puoi...",
+    "1": "Ah già, prendi questo."
+   },
+   "MSG_HIJIRI_050_4": {
+    "1": "L'ho trovato quando sono entrato nell'ospedale. Con questo dovresti riuscire ad accedere all'ala secondaria."
+   }
+  },
+  "event/e630/e635/scr/e635.bf.msg": {
+   "MSG_001": {
+    "0": "...Ciao, <NAME2N 0>."
+   }
+  },
+  "event/e710/e711/scr/e711.bf.msg": {
+   "MSG_008_002": {
+    "0": "Un demone nasce due volte...",
+    "1": "...Accetterà l'oscurità...?"
+   }
+  },
+  "event/e710/e713/scr/e713.bf.msg": {
+   "MSG_009": {
+    "0": "Sterminare tutti coloro che ostacolano il suo piano,",
+    "1": "ed eliminare chi non condivide il suo ideale..."
+   },
+   "MSG_012": {
+    "0": "Tuttavia, la direzione del nuovo mondo non è ancora stata decisa.",
+    "1": "Il mondo che immagina diventerà realtà,",
+    "2": "o nascerà un mondo diverso?",
+    "3": "La risposta a quella domanda... L'esito...",
+    "4": "...potrebbe dipendere dalle azioni che compirai da ora in poi.",
+    "5": "Fai attenzione e non abbandonare la strada in cui credi..."
+   }
+  },
+  "event/e720/e721/scr/e721.bf.msg": {
+   "HIKAWA_MSG_012": {
+    "3": "La risposta a quella domanda... L'esito...",
+    "4": "...potrebbe dipendere dalle azioni che compirai da ora in poi.",
+    "5": "Fai attenzione e non abbandonare la strada in cui credi..."
+   }
+  },
+  "event/e740/e740/scr/e740.bf.msg": {
+   "MSG_012": {
+    "3": "Peccato che non ci siano spettatori,",
+    "4": "ma credo che sarà comunque uno spettacolo eccellente, ora che io e te ci contendiamo il candelabro."
+   },
+   "MSG_015": {
+    "0": "...Benvenuto nell'arena di sangue."
+   }
+  },
+  "fld/f/f001/f001.bf.msg": {
+   "SHIBUYANPC": {
+    "0": "Ehi, ehi! Il Parco Yoyogi è tutto chiuso, per via di una rivolta."
+   }
+  },
+  "fld/f/f002/f002.bf.msg": {
+   "F002_SINEN_01": {
+    "0": "...Eh?",
+    "1": "Come hai fatto a uscire dall'ospedale?",
+    "2": "Lì non c'era Forneus?"
+   }
+  },
+  "fld/f/f003/f003.bf.msg": {
+   "NIHIRO": {
+    "0": "Torna a casa!"
+   },
+   "KOUSOKU": {
+    "0": "Da qui in poi è tutto sotto il controllo diretto dell'Assemblea di Nihilo!",
+    "1": "Non posso lasciar passare un demone sospetto come te!",
+    "2": "Quindi sparisci, subito!"
+   }
+  },
+  "fld/f/f007/f007.bf.msg": {
+   "BOSS_SEL0": {
+    "0": "Fai in modo di <COLOR 1>avere tutti i cuori<COLOR 0>.",
+    "1": "Non voglio quei cuori del cavolo."
+   }
+  },
+  "fld/f/f014/f014.bf.msg": {
+   "IDCARDGET": {
+    "0": "> C'è un <COLOR 1>tesserino da dipendente<COLOR 0>. Vuoi raccoglierlo?"
+   },
+   "IDCARDGET_NO": {
+    "0": "> Hai rinunciato al <COLOR 1>tesserino da dipendente<COLOR 0>."
+   },
+   "IDCARDGET_HIKAWA": {
+    "0": "> Hai la sensazione di aver incontrato <COLOR 1>Hikawa<COLOR 0>."
+   },
+   "HATEHOS": {
+    "0": "Odio gli ospedali. Mi mettono sempre addosso un senso d'inquietudine. Non vorrei morirci!",
+    "1": "Eh? Non è il momento? Sono apparsi dei demoni?!?",
+    "2": "Davvero?! ...Beh, basta che non ci siano fantasmi. Ho una paura matta dei fantasmi!"
+   },
+   "BOSS": {
+    "0": "Vuoi passare?",
+    "1": "Che c'è, pensi di potermi battere?"
+   },
+   "BOSS_YES": {
+    "0": "Ah sì...?",
+    "1": "Allora, fatti sotto!!!"
+   },
+   "BOSS_NO": {
+    "0": "Una scelta saggia!",
+    "1": "Faresti meglio a non lasciare quest'ospedale.",
+    "2": "Arrenditi, perdente."
+   },
+   "IRIGUTI": {
+    "0": "> Senti la presenza di qualcuno sul tetto.",
+    "1": "> Vuoi entrare dalla porta?"
+   },
+   "RNTODORE_OPEN": {
+    "0": "L'inizio del Vortex termina qui.",
+    "1": "Dopo questo evento, il mondo diventerà un Vortex.",
+    "2": "Poi ti trasformerà in un umano demoniaco.",
+    "3": "Poi ti sveglierai nella stanza 203."
+   },
+   "SEKYU2A": {
+    "2": "Il cancello si è chiuso!"
+   },
+   "ISA_DENWA": {
+    "0": "*drin* *drin*"
+   },
+   "ISA_DENWA2": {
+    "0": "Pronto? Pronto?",
+    "1": "Maledizione! L'ascensore si è bloccato!!",
+    "2": "Sto premendo il pulsante d'emergenza, ma non succede niente...",
+    "3": "Dannazione! Tecnologia moderna un corno!"
+   },
+   "ISA_DENWA3": {
+    "0": "> Senti <NAME2N 2> che prende a calci la porta."
+   },
+   "ISA_DENWA4": {
+    "0": "...Comunque, non è il momento di pensare a <NAME2N 3>! Manda qualcuno qui!",
+    "1": "Sì, so chi è Reiko... È al secondo piano!",
+    "2": "Se Reiko non c'è, va bene chiunque...",
+    "3": "Comun... que... chia... ma... qual... cuno..."
+   },
+   "ISA_DENWA5": {
+    "0": "> Il segnale si sta indebolendo."
+   },
+   "OKUJOU1": {
+    "0": "> Questa porta conduce al tetto."
+   },
+   "HIKAWASARU": {
+    "0": "> L'uomo se n'è andato."
+   },
+   "FURI_LUS6": {
+    "0": "Forse è... un amore esclusivo per sé stessi."
+   },
+   "FURI_LUS7": {
+    "0": "Trasforma il tuo principio in potere e sopravvivi al caos."
+   },
+   "CHIAKI_1F": {
+    "0": "Sei in ritardo. Stavamo per tornare a casa!",
+    "1": "...Scherzavo. Senti, abbiamo aspettato, ma non abbiamo ancora visto Yuko.",
+    "2": "Questo ospedale è strano. Non c'è nessuno, nemmeno alla reception.",
+    "3": "Ho chiesto a <NAME2N 2> di cercare Yuko, ma non è ancora tornato.",
+    "4": "*sigh* Forse dovrei tornare a casa...",
+    "5": "Cos'è quella rivista?",
+    "6": "Ayakashi Monthly? Mai sentita. È nuova?",
+    "9": "Ti aspetto qui. ...Wow, che rivista dall'aspetto bizzarro."
+   },
+   "ISAMU_2F": {
+    "0": "Wow!!!",
+    "1": "Ah, sei tu. Amico! Non spaventarmi così!",
+    "2": "Comunque, in questo ospedale c'è qualcosa che non va, sul serio. Non c'era nessuno, vero?"
+   },
+   "ISAMU_2F2": {
+    "0": "Davvero? C'è sicuramente qualcosa sotto!"
+   },
+   "ISAMU_2FNO": {
+    "0": "Davvero? Ah... intendi <NAME2N 3>."
+   },
+   "ISAMU_2F3": {
+    "0": "*sigh* Non vedevo l'ora di stare un po' con Yuko.",
+    "1": "Amico, che cos'ha questo ospedale? Sembra una casa stregata.",
+    "2": "Hai visto il seminterrato? Amico! Sembra che laggiù stiano creando una specie di mostro.",
+    "3": "Solo a pensarci mi viene da......!",
+    "4": "Ehi, amico... Devo andare a fare pipì.",
+    "5": "<NAME2N 3> è nell'atrio, giusto? Ci vediamo lì. Ciao ciao!"
+   },
+   "RECHIAKI_1F": {
+    "0": "Ehi, riguardo a questa rivista...",
+    "1": "C'è un servizio speciale su questo gruppo chiamato \"Culto di Gaia\".",
+    "2": "Il loro capo, Hikawa... L'ho già visto!",
+    "3": "È stato tempo fa, ed era con Yuko.",
+    "4": "Fa paura. Secondo il Canone di Miroku, il mondo \"sarà inghiottito dal caos\".",
+    "5": "Dubito fortemente che succederà qualcosa, ma sono in pensiero per Yuko e per questo ospedale...",
+    "6": "Ah, già. Quando ho raccontato tutto a <NAME2N 2>, è andato a dare un'altra occhiata in giro.",
+    "7": "Mi ha dato questo. Dagli un'occhiata."
+   },
+   "LUSI_2F2": {
+    "0": "Non dovresti sbrigarti? Il conto alla rovescia è già iniziato."
+   },
+   "LUSI_2F3": {
+    "0": "Manca poco. Il caos sta per arrivare..."
+   }
+  },
+  "fld/f/f015/f015.bf.msg": {
+   "GIMIC01_NO": {
+    "0": "> La porta è stata lasciata aperta..."
+   },
+   "F015_SINEN06_YES01": {
+    "0": "Lì c'è Forneus, quindi non c'è modo di uscire..."
+   },
+   "F015_SINEN06_YES02": {
+    "0": "Ehi! Era divertente, la città?"
+   },
+   "F015_SINEN07": {
+    "1": "È forte quasi quanto me. Credo..."
+   },
+   "F015_SINEN12": {
+    "0": "Eh...? Dove siamo, mi chiedi?",
+    "1": "Nel seminterrato dell'<COLOR 1>ospedale Shinjuku Eisei<COLOR 0>, ovviamente."
+   },
+   "F015_SINEN14": {
+    "1": "Anche se potessimo uscire, ci sono demoni così dappertutto!",
+    "2": "Possiamo solo nasconderci e tremare di paura!"
+   }
+  },
+  "fld/f/f016/f016.bf.msg": {
+   "PIXIE7": {
+    "0": "Datemi man forte! Forza, forza!"
+   },
+   "PIXIE7_2": {
+    "0": "È lui, vero? Dobbiamo solo cacciarlo, giusto? Lascia fare a noi!"
+   },
+   "HI_PIXIE": {
+    "0": "Prima o poi dobbiamo morire tutti! Io sto solo cercando di accelerare i tempi per te!"
+   },
+   "SAIKAI_2": {
+    "0": "Stai cercando di raggiungere la torre di comunicazione? Le mie sorelle ti stanno dando del filo da torcere, vero...?"
+   },
+   "SAIKAI_3": {
+    "0": "Bene! Ti aiuterò a passare, senza problemi!"
+   },
+   "EREA_3_NPC": {
+    "0": "Stavo osservando le Pixie e ho notato una cosa...",
+    "1": "Sembra che abbiano due \"formazioni\" quando si nascondono.",
+    "2": "Da qui, una formazione sembra una X.",
+    "3": "E l'altra sembra una croce."
+   },
+   "PIX_MES_DOOR": {
+    "0": "La porta è chiusa... È opera delle mie amiche là dentro?",
+    "1": "Se vuoi entrare nel cantiere, c'è un ingresso dal lato di Harajuku."
+   },
+   "LUS_01": {
+    "0": "> C'è qualcuno vicino alla panchina..."
+   },
+   "LUS_02": {
+    "1": "Una <COLOR 1>ragazza umana<COLOR 0> si trova ora al quartier generale dei Mantra."
+   },
+   "LUS_03": {
+    "0": "Sì, lo so, mio piccolo signore.",
+    "1": "Credo sia la stessa signorina che era all'ospedale."
+   },
+   "LUS_04": {
+    "0": "Mi chiedo se stia pensando di concepire una Ragione.",
+    "1": "Sono davvero interessato."
+   },
+   "LUS_05": {
+    "0": "Anch'io, mio piccolo signore.",
+    "1": "Ikebukuro tornerà a essere piena di azione."
+   },
+   "END_HIPIKU2": {
+    "0": "Non ti dimenticheremo mai!"
+   }
+  },
+  "fld/f/f017/f017.bf.msg": {
+   "F017_SINEN_04": {
+    "0": "Ehi, hai sentito?"
+   },
+   "F017_SINEN_07": {
+    "1": "Di cosa parlavi con quell'umano?"
+   },
+   "F017_DEVIL01_03": {
+    "0": "Miao! Miao! È stato fantastico! Ora devo mantenere la mia parte dell'accordo."
+   },
+   "F017_DEVIL02_01": {
+    "1": "Ti stai godendo la vita da demone al massimo? Che ne dici di un drink?"
+   },
+   "F017_DEVIL02_02": {
+    "0": "> Vuoi bere un bicchiere di \"Spirito di Megido\"?"
+   },
+   "F017_DEVIL02_NO": {
+    "0": "Tsk, tsk, tsk. Sei ancora un ragazzino..."
+   },
+   "F017_DEVIL02_YES2": {
+    "0": "Niente male, amico."
+   },
+   "F017_DEVIL02_03": {
+    "1": "Ti stai godendo la vita da demone al massimo?"
+   },
+   "F017_DEVIL_03": {
+    "0": "Noi demoni tendiamo a farci la guerra per il Magatsuhi.",
+    "1": "E ancora di più quando i nostri principi sono diversi."
+   },
+   "F017_SINEN_08": {
+    "0": "Ho sentito che l'organizzazione di Ginza ha un capo molto astuto.",
+    "1": "In più... è un umano!"
+   },
+   "F017_SINEN_11": {
+    "0": "Che sta succedendo qui?",
+    "1": "Prima una ragazza umana, e ora un nuovo demone. Che altro ci aspetta?!?"
+   }
+  },
+  "fld/f/f020/f020.bf.msg": {
+   "SECOND_ENT": {
+    "0": "> Dal buco esce della luce.",
+    "1": "> Vuoi metterci sopra la mano?"
+   },
+   "CUBE_GARD02": {
+    "0": "Come osi!! Sei un uomo morto!!"
+   },
+   "CUBE_GARD03": {
+    "0": "> Hai sconfitto il demone sentinella."
+   },
+   "HIJIRI01": {
+    "0": "Questa cupola è una copertura; la vera struttura è al piano di sotto.",
+    "1": "Hai visto quella stanza che gira, vero? Ci penso io, come sempre.",
+    "2": "Andresti comunque, anche se ti dicessi di no, vero? ...Sì, me l'aspettavo."
+   },
+   "HEISHI02": {
+    "0": "Eheheh. Non provare nemmeno a resistere..."
+   },
+   "HEISHI_KARI": {
+    "0": "> Hai sconfitto il demone sentinella."
+   },
+   "HEISHI_KARI02": {
+    "0": "> Hai sconfitto i demoni sentinella."
+   },
+   "TERMINAL": {
+    "0": "> Vuoi collegarti all'altare?"
+   },
+   "BOSS01_WIN": {
+    "0": "> Hai sconfitto Beiji-Weng!"
+   },
+   "BOSS03": {
+    "0": "Quindi sei arrivato...",
+    "1": "Sono Ose... uno degli angeli caduti e un potente guerriero di Nihilo.",
+    "2": "Il comandante Hikawa è nella stanza dietro di me."
+   },
+   "BOSS04": {
+    "1": "Potrai entrare solo passando sul mio cadavere. Ti avverto... non sono mai stato sconfitto!"
+   },
+   "BOSS05": {
+    "0": "Preparati al tuo viaggio verso l'oblio!"
+   },
+   "BOSS03_WIN": {
+    "0": "> Hai sconfitto Legione!"
+   },
+   "SYOKERA01": {
+    "0": "> Hai davanti il <COLOR 1>Kila rosso<COLOR 0>."
+   },
+   "SYOKERA03": {
+    "0": "> Hai davanti il <COLOR 1>Kila bianco<COLOR 0>."
+   },
+   "KIUN_SYS_WIN": {
+    "0": "> Hai sconfitto Kaiwan."
+   },
+   "KIUN_SYS_WIN_NG": {
+    "0": "> Non c'è nessun Kila."
+   },
+   "F20_AREA01_MOBAHN1": {
+    "2": "Non sono ammessi i demoni che credono solo nel potere!"
+   }
+  },
+  "fld/f/f021/f021.bf.msg": {
+   "F21_AREA1_NPC1": {
+    "0": "Eh?",
+    "1": "Visto che sei qui dentro, significa che ora possiamo uscire?"
+   },
+   "F21_AREA1_NPC2": {
+    "0": "Se prendi questa strada, arriverai ad Akasaka e a Sannou."
+   },
+   "F21_AREA1_NPC3": {
+    "0": "Ho sentito che questo Hikawa sta trasferendo il Magatsuhi ad Akasaka."
+   },
+   "F21_AREA2_NPC1": {
+    "0": "Sembra che questo Hikawa diventerà il capo del mondo. Forte, eh?"
+   },
+   "F21_AREA2_NPC2": {
+    "0": "Non mi importa chi sia il capo...",
+    "1": "Voglio solo vedere l'ultimo numero di Ayakashi Monthly!!"
+   },
+   "F21_AREA2_NPC3": {
+    "0": "Ci si può fidare di questo Hikawa?",
+    "1": "Tu che ne pensi?"
+   },
+   "F21_AREA4_NPC1": {
+    "0": "Attento alle pendenze ripide!",
+    "1": "Scivolerai fino in fondo, e poi... SPLAT."
+   },
+   "F21_AREA6_NPC1": {
+    "0": "Ho sentito che quegli dei evocati con il Magatsuhi non sono veri dei...",
+    "1": "Significa che sono demoni?"
+   },
+   "F21_AREA6_NPC2": {
+    "0": "> Nessuna risposta... È solo un buffone ubriaco."
+   }
+  },
+  "fld/f/f022/f022.bf.msg": {
+   "F22_AREA1_NPC1": {
+    "0": "Anche tu stai cercando di arrivare a Ikebukuro?",
+    "1": "Io ti consiglio di tornare indietro.",
+    "2": "Più avanti c'è un cane pazzo che blocca la strada. È un vero teppista!"
+   },
+   "F22_AREA1_NPC2": {
+    "0": "Ehi! Hai visto quel cane gigante?"
+   },
+   "F22_AREA1_NPC2_YES": {
+    "0": "Quel cane... Forse fa la guardia ai Mantra... O forse gli piace solo dare la caccia alla gente."
+   },
+   "F22_AREA1_NPC2_NO": {
+    "0": "Se vai avanti, lo vedrai. Stai attento a non farti mangiare. È una minaccia a quattro zampe!"
+   },
+   "F22_AREA3_KEL2": {
+    "0": "> Un cane feroce blocca il passaggio!"
+   }
+  },
+  "fld/f/f023/f023.bf.msg": {
+   "F023_DEVIL_TARM_01_HATEN": {
+    "0": "Deciditi..."
+   }
+  },
+  "fld/f/f041/f041.bf.msg": {
+   "F041_AREA9_SINEN_KAMARA__4": {
+    "3": "Non farti cogliere impreparato!"
+   }
+  }
+ },
+ "options": {
+  "what happened?": "Cos'è successo?",
+  "what's a rinzo?": "Cos'è quel cilindro?",
+  "of course i do.": "Ovviamente.",
+  "you're too whiny.": "Ti lamenti troppo.",
+  "that was me alright!": "Sono stato proprio io!",
+  "emperor who?": "Quale imperatore?",
+  "bottoms up.": "Cin cin.",
+  "i'll pass.": "Passo.",
+  "sounds purrrfect.": "Mi sembra miao-raviglioso.",
+  "sounds rough.": "Sembra dura.",
+  "i saw him alright.": "Sì, l'ho visto.",
+  "forneus, who?": "Forneus? Chi è?",
+  "i know.": "Lo so.",
+  "i dunno.": "Non so.",
+  "i killed him.": "L'ho ucciso.",
+  "yeah, i think i am.": "Sì, credo di sì.",
+  "n-no, s-sir.": "N-No, s-signore.",
+  "a bright future.": "Un futuro radioso.",
+  "a dark future.": "Un futuro cupo.",
+  "maybe later.": "Magari più tardi.",
+  "if you say so.": "Se lo dici tu.",
+  "i'm not budging.": "Non mi muovo.",
+  "actually, yeah.": "In effetti, sì.",
+  "not really.": "Non proprio.",
+  "of course.": "Certamente.",
+  "of course not.": "Certo che no.",
+  "no comment.": "Nessun commento.",
+  "i didn't know.": "Non ne avevo idea.",
+  "i beat 'em.": "Li ho sconfitti io.",
+  "my pleasure.": "Con piacere.",
+  "sorry, but i need your help.": "Scusa, ma mi serve il tuo aiuto.",
+  "sure, why not?": "Certo, perché no?",
+  "nah, i'd rather not.": "No, preferirei di no.",
+  "sure, go ahead.": "Certo, procedi.",
+  "no thanks.": "No, grazie.",
+  "go ahead.": "Fa' pure.",
+  "no, you may not.": "No, non puoi.",
+  "don't flatter yourself.": "Non farti illusioni.",
+  "no, you should bow down.": "No, inchinati tu.",
+  "hell, no!": "Neanche per sogno!",
+  "no, only you think that way.": "No, lo pensi solo tu.",
+  "round and round, doe-see-doe!": "Giro giro tondo e via col ballo!",
+  "uh, no.": "Ehm, no.",
+  "innocent!": "Innocente!",
+  "you're right. they don't matter.": "Hai ragione. Non contano.",
+  "no, i'm the designated driver.": "No, stasera guido io.",
+  "take it with you.": "Portalo con te.",
+  "take with you.": "Portalo con te.",
+  "huh? wha?": "Eh? Cosa?",
+  "who cares?": "Chi se ne importa?",
+  "yeah, \"pwetty\" wierd.": "Sì, \"pwoprio\" strano.",
+  "it would end all fighting.": "Porrebbe fine a ogni scontro.",
+  "people talk with their fists.": "La gente parla con i pugni.",
+  "no, thinking is good.": "No, pensare è una cosa buona.",
+  "we should care for others.": "Dovremmo prenderci cura degli altri.",
+  "i don't know.": "Non lo so.",
+  "that's what i always say.": "È quello che dico sempre.",
+  "no, absolutely not.": "No, assolutamente no.",
+  "absolutely not.": "Assolutamente no.",
+  "no, you shouldn't.": "No, non dovresti.",
+  "yes, they're evil.": "Sì, sono malvagi.",
+  "no, they're not evil.": "No, non sono malvagi.",
+  "they're not evil.": "Non sono malvagi.",
+  "yes, it's okay.": "Sì, va bene.",
+  "no, it's wrong.": "No, è sbagliato.",
+  "it's wrong.": "È sbagliato.",
+  "others are more important.": "Gli altri sono più importanti.",
+  "yeah, i'm hot-blooded!": "Sì, ho il sangue caldo!",
+  "no, i'm as cold as ice.": "No, sono freddo come il ghiaccio.",
+  "it's all their fault.": "È tutta colpa loro.",
+  "it's not their fault.": "Non è colpa loro.",
+  "yeah, it has worth.": "Sì, ha valore.",
+  "of course they do.": "Certo che sì.",
+  "yeah, of course!": "Sì, certo!",
+  "i'm out of practice.": "Sono fuori allenamento.",
+  "i'm sure it's the right thing.": "Sono sicuro che sia la cosa giusta.",
+  "actually, i have no idea.": "In realtà, non ne ho idea.",
+  "er, that's a minor detail.": "Ehm, è un dettaglio trascurabile."
+ },
+ "elfcode": {
+  "nospace": "Spazio insufficiente.\nServono almeno 171 KB\nper salvare i dati\ndi questo gioco.",
+  "overwrite": "Se decidi di salvare,\ni dati precedenti saranno sovrascritti.\nSei sicuro?",
+  "bootnocard": "Nessuna memory card (8MB)(for PlayStation®2)\nnello slot 1 MEMORY CARD.\nPer salvare serve una\nmemory card (8MB)(for PlayStation®2)\ncon almeno 171 KB liberi.\nVuoi iniziare comunque?",
+  "bootnospace": "Spazio insufficiente sulla\nmemory card (8MB)(for PlayStation®2)\nnello slot 1 MEMORY CARD.\nPer salvare serve una\nmemory card (8MB)(for PlayStation®2)\ncon almeno 171 KB liberi.\nVuoi iniziare comunque?",
+  "noname": "- anonimo -"
+ },
+ "short": {
+  "Centro commerciale sotterraneo 1S": "C.C. sotterraneo 1S",
+  "Centro commerciale sotterraneo 2S": "C.C. sotterraneo 2S",
+  "15S: piano del nucleo autentico": "15S: nucleo autentico",
+  "Stanza del tesoro bianco": "Stanza tesoro bianco",
+  "Stanza del tesoro giallo": "Stanza tesoro giallo",
+  "Stazione Higashi-Ikebukuro": "Staz. Higashi-Ikebukuro",
+  "Altare del tempio bianco": "Altare tempio bianco",
+  "Corridoio del sancta sanctorum": "Corr. sancta sanctorum",
+  "Centro medico di Shinjuku": "C. medico di Shinjuku",
+  "Yoyogi National Gymnasium": "Palestra naz. di Yoyogi",
+  "Stadio di atletica Yoyogi": "Stadio atletica Yoyogi",
+  "Quartier generale di Mantra": "Quartier gen. di Mantra",
+  "Museo di arte occidentale": "Museo arte occidentale",
+  "Dipartimento della difesa": "Dip. della difesa",
+  "Cestino della spazzatura": "Cestino spazzatura",
+  "Sottopasso: uscita Waseda": "Sottop.: uscita Waseda",
+  "Sottopasso: uscita Harumi": "Sottop.: uscita Harumi",
+  "Accesso al centro commerciale sotterraneo": "Accesso C.C. sotterr.",
+  "Grande sottopasso di Ginza": "Gran sottopasso di Ginza",
+  "Sali sulla scala": "Sali la scala",
+  "Scendi dalla scala": "Scendi la scala"
+ },
+ "labels": {
+  "RACE": "SPECIE",
+  "NAME": "NOME",
+  "LV": "LV",
+  ":Show/hide symbol help": ":Vedi/Nascondi legenda",
+  ":Status": ":Stat",
+  "Rank Up / Rank Down": "Rango+ / Rango-",
+  "Registered:": "Registrato:",
+  "Sort": "Ordina",
+  "Change Page": "Cambia pagina",
+  "Money:": "Denaro:",
+  "Status": "Stat",
+  "VIEW MODE": "VISUALIZZA",
+  "Register": "Reg. tutti",
+  "All": "",
+  "Registered data": "Dati registrati",
+  "Current status": "Stato attuale",
+  "MAIN MENU": "MENU PRINCIPALE",
+  "Select": "Scegli",
+  "Delete": "Elimina",
+  "Full": "",
+  "Name": "Nome",
+  "CONFIG": "CONFIG."
+ },
+ "screens": {
+  "title/att_font.tmx": [
+   "Grafica, personaggi e trame",
+   "rappresentati in questo gioco sono",
+   "frutto di pura fantasia.",
+   "Qualsiasi somiglianza con persone",
+   "viventi o defunte è del tutto casuale.",
+   "Le opinioni e i punti di vista espressi",
+   "non riflettono necessariamente quelli di",
+   "Atlus USA o dei suoi dipendenti."
+  ]
+ },
+ "rows": {
+  "battle_it:HEEHAW_QUESTION_IT|HEEHAW_QUESTION_L0065": "Perché pensi certe cose?",
+  "battle_it:HEEHAW_QUESTION_IT|HEEHAW_QUESTION_L0094": "Sarai sempre una schiappa.",
+  "battle_it:LADY_QUESTION_IT|LADY_QUESTION_L0053": "I demoni vivano a modo loro.",
+  "battle_it:LADY_QUESTION_IT|LADY_QUESTION_L0059": "No, il materialismo è positivo.",
+  "battle_it:LORD_FLOW_IT|LORD_FLOW_L0133": "Non sono un popolano con cui mercanteggiare! Non ridurrò il prezzo!",
+  "battle_it:LORD_QUESTION_IT|LORD_QUESTION_L0055": "Dobbiamo sempre pensare.",
+  "common_it:DATHEARTSHELP_IT|DATHEARTSHELP_L0012": "Conferisce abilità anti-alterazioni\n<material=\"MsgFont2\">Resistente a: fisico<material=\"MsgFont0\"> <material=\"MsgFont1\">Debole a: fuoco/ghiaccio",
+  "common_it:DDS3CONFIGHELP_IT|DDS3CONFIGHELP_L0001": "L'ultima scelta sarà evidenziata per prima.\nVale solo per il menu COMBATTI.",
+  "e022_it:E022_IT|f022_F22_AREA20_MOBAHN1_042": "Simulacro di guardia",
+  "e022_it:E022_IT|f022_F22_AREA20_MOBAHN1_2_043": "Simulacro di guardia",
+  "e022_it:E022_IT|f022_F22_AREA20_MOBAHN2_044": "Simulacro di guardia",
+  "e022_it:E022_IT|f022_F22_AREA20_MOBAHN4_046": "Simulacro di guardia",
+  "e022_it:E022_IT|f022_F22_AREA20_MOBAHN4_2_047": "Simulacro di guardia",
+  "e022_it:E022_IT|f022_F22_AREA20_MOBAHN5_048": "Simulacro di guardia",
+  "e022_it:E022_IT|f022_F22_AREA20_MOBAHN6_049": "Simulacro di guardia",
+  "e022_it:E022_IT|f022_F22_AREA20_MOBAHN7_050": "Simulacro di guardia",
+  "e041m_it:E041M_IT|F041_L0009": "Il punteggio più alto in tutte le battaglie",
+  "e726_it:E726_IT|e726_msg_MSG_LUI_060_1_004": "Anziano in sedia a rotelle",
+  "e726_it:E726_IT|e726_msg_MSG_LUI_060_2_005": "Anziano in sedia a rotelle",
+  "e726_it:E726_IT|e726_msg_MSG_LUI_070_1_006": "Anziano in sedia a rotelle",
+  "e726_it:E726_IT|e726_msg_MSG_LUI_070_2_007": "Anziano in sedia a rotelle",
+  "e726_it:E726_IT|e726_msg_MSG_LUI_080_1_008": "Anziano in sedia a rotelle",
+  "e726_it:E726_IT|e726_msg_MSG_LUI_080_2_009": "Anziano in sedia a rotelle",
+  "e726_it:E726_IT|e726_msg_MSG_LUI_090_1_010": "Anziano in sedia a rotelle",
+  "e726_it:E726_IT|e726_msg_MSG_LUI_090_2_011": "Anziano in sedia a rotelle",
+  "e727_it:E727_IT|e727_msg_MSG_002": "Anziano in sedia a rotelle",
+  "e727_it:E727_IT|e727_msg_MSG_002B": "Anziano in sedia a rotelle",
+  "e727_it:E727_IT|e727_msg_MSG_003": "Anziano in sedia a rotelle"
+ }
+}

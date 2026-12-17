@@ -1,0 +1,637 @@
+{
+ "pages": {
+  "event/e610/e619/scr/e619.bf.msg": {
+   "MSG_HIJIRI_050_2": {
+    "0": "Wenn du kannst ...",
+    "1": "Ach ja, nimm das hier."
+   },
+   "MSG_HIJIRI_050_4": {
+    "1": "Das habe ich gefunden, als ich das Krankenhaus betreten habe. Damit solltest du in den Anbau kommen."
+   }
+  },
+  "event/e630/e635/scr/e635.bf.msg": {
+   "MSG_001": {
+    "0": "... Hallo, <NAME2N 0>."
+   }
+  },
+  "event/e710/e711/scr/e711.bf.msg": {
+   "MSG_008_002": {
+    "0": "Ein Dämon wird zweimal geboren ...",
+    "1": "... Wird er die Dunkelheit annehmen ...?"
+   }
+  },
+  "event/e710/e713/scr/e713.bf.msg": {
+   "MSG_009": {
+    "0": "Alle zu beseitigen, die sich seinem Plan in den Weg stellen,",
+    "1": "und diejenigen loszuwerden, die sein Ideal nicht teilen ..."
+   },
+   "MSG_012": {
+    "0": "Dennoch ist die Richtung der neuen Welt noch ungewiss.",
+    "1": "Wird die Welt, die er sich vorstellt, Wirklichkeit werden,",
+    "2": "oder wird eine andere Welt geboren?",
+    "3": "Die Antwort auf diese Frage ... Der Ausgang ...",
+    "4": "... mag von den Taten abhängen, die du von nun an vollbringst.",
+    "5": "Sei vorsichtig und weiche nicht von dem Weg ab, an den du glaubst ..."
+   }
+  },
+  "event/e720/e721/scr/e721.bf.msg": {
+   "HIKAWA_MSG_012": {
+    "3": "Die Antwort auf diese Frage ... Der Ausgang ...",
+    "4": "... mag von den Taten abhängen, die du von nun an vollbringst.",
+    "5": "Sei vorsichtig und weiche nicht von dem Weg ab, an den du glaubst ..."
+   }
+  },
+  "event/e740/e740/scr/e740.bf.msg": {
+   "MSG_012": {
+    "3": "Es ist bedauerlich, dass wir keine Zuschauer haben,",
+    "4": "aber ich glaube, es wird trotzdem eine hervorragende Vorstellung, wenn du und ich um die Menora kämpfen."
+   },
+   "MSG_015": {
+    "0": "... Willkommen in der Arena des Blutes."
+   }
+  },
+  "fld/f/f001/f001.bf.msg": {
+   "SHIBUYANPC": {
+    "0": "Hey, hey! Der Yoyogi Park ist komplett abgesperrt, weil es einen Aufruhr gab."
+   }
+  },
+  "fld/f/f002/f002.bf.msg": {
+   "F002_SINEN_01": {
+    "0": "... Hä?",
+    "1": "Wie bist du aus dem Krankenhaus rausgekommen?",
+    "2": "War da nicht Forneus?"
+   }
+  },
+  "fld/f/f003/f003.bf.msg": {
+   "NIHIRO": {
+    "0": "Geh nach Hause!"
+   },
+   "KOUSOKU": {
+    "0": "Alles ab hier steht unter der direkten Kontrolle des Rats von Nihilo!",
+    "1": "Einen verdächtigen Dämon wie dich lasse ich hier nicht durch!",
+    "2": "Also verschwinde, und zwar sofort!"
+   }
+  },
+  "fld/f/f004/f004.bf.msg": {
+   "F004_YESNO_SEL": {
+    "0": "Ja, das war ich!",
+    "1": "Welcher Kaiser?"
+   }
+  },
+  "fld/f/f007/f007.bf.msg": {
+   "BOSS_SEL0": {
+    "0": "Sorge dafür, dass <COLOR 1>du alle Herzen hast<COLOR 0>.",
+    "1": "Ich brauche keine blöden Herzen."
+   }
+  },
+  "fld/f/f014/f014.bf.msg": {
+   "IDCARDGET": {
+    "0": "> Hier liegt ein <COLOR 1>Dienstausweis<COLOR 0>. Willst du ihn aufheben?"
+   },
+   "IDCARDGET_NO": {
+    "0": "> Du hast den <COLOR 1>Dienstausweis<COLOR 0> liegen lassen."
+   },
+   "IDCARDGET_HIKAWA": {
+    "0": "> Du hast das Gefühl, <COLOR 1>Hikawa<COLOR 0> begegnet zu sein."
+   },
+   "SINEN_ODO": {
+    "0": "Hä?!"
+   },
+   "HATEHOS": {
+    "0": "Ich hasse Krankenhäuser. Die machen mir immer eine Gänsehaut. Ich will bloß nicht in einem sterben!",
+    "1": "Was? Dafür ist jetzt keine Zeit? Es sind Dämonen aufgetaucht?!",
+    "2": "Echt jetzt?! ... Na ja, Hauptsache, es gibt keine Geister. Ich habe solche Angst vor Geistern!"
+   },
+   "BOSS": {
+    "0": "Du willst hier durch?",
+    "1": "Was denn, glaubst du etwa, du kannst mich besiegen?"
+   },
+   "BOSS_YES": {
+    "0": "Ach ja ...?",
+    "1": "Dann komm schon!!!"
+   },
+   "BOSS_NO": {
+    "0": "Eine kluge Entscheidung!",
+    "1": "Am besten verlässt du dieses Krankenhaus gar nicht erst.",
+    "2": "Gib auf, Versager."
+   },
+   "IRIGUTI": {
+    "0": "> Du spürst die Anwesenheit von jemandem auf dem Dach.",
+    "1": "> Durch die Tür gehen?"
+   },
+   "RNTODORE_OPEN": {
+    "0": "Hier endet der Beginn des Vortex.",
+    "1": "Nach diesem Ereignis wird die Welt zu einem Vortex.",
+    "2": "Dann wird er dich in einen dämonischen Menschen verwandeln.",
+    "3": "Danach wirst du in Zimmer 203 aufwachen."
+   },
+   "SEKYU2A": {
+    "2": "Das Tor hat sich geschlossen!"
+   },
+   "ISA_DENWA": {
+    "0": "*riiing* *riiing*"
+   },
+   "ISA_DENWA2": {
+    "0": "Hallo? Hallo?",
+    "1": "Verdammt! Der Aufzug ist ausgefallen!!",
+    "2": "Ich drücke den Notfallknopf, aber nichts passiert ...",
+    "3": "Mist! Moderne Technik, von wegen!"
+   },
+   "ISA_DENWA3": {
+    "0": "> Du hörst, wie <NAME2N 2> gegen die Tür tritt."
+   },
+   "ISA_DENWA4": {
+    "0": "... Wie auch immer, jetzt ist keine Zeit für <NAME2N 3>! Schick jemanden her!",
+    "1": "Ja, ich weiß, wer Reiko ist ... Sie ist im zweiten Stock!",
+    "2": "Wenn Reiko nicht da ist, tut es jeder andere ...",
+    "3": "Irgend... wie... ruf... je... man... den... an..."
+   },
+   "ISA_DENWA5": {
+    "0": "> Das Signal wird schwächer."
+   },
+   "OKUJOU1": {
+    "0": "> Diese Tür führt aufs Dach."
+   },
+   "HIKAWASARU": {
+    "0": "> Der Mann ist gegangen."
+   },
+   "FURI_LUS6": {
+    "0": "Vielleicht ist es ... eine ausschließliche Liebe zu sich selbst."
+   },
+   "FURI_LUS7": {
+    "0": "Verwandle dein Prinzip in Macht und überlebe das Chaos."
+   },
+   "CHIAKI_1F": {
+    "0": "Du kommst zu spät. Wir wollten gerade nach Hause!",
+    "1": "... War nur ein Scherz. Schau mal, wir warten schon eine Weile, aber wir haben Yuko nicht getroffen.",
+    "2": "Dieses Krankenhaus ist merkwürdig. Hier ist niemand, nicht mal am Empfang.",
+    "3": "Ich habe <NAME2N 2> gebeten, nach Yuko zu suchen, aber er ist noch nicht zurück.",
+    "4": "*seufz* Vielleicht sollte ich nach Hause gehen ...",
+    "5": "Was ist das für ein Magazin?",
+    "6": "Ayakashi Monthly? Nie davon gehört. Ist das neu?",
+    "9": "Ich warte hier. ... Wow, was für ein bizarres Magazin."
+   },
+   "ISAMU_2F": {
+    "0": "Woah!!!",
+    "1": "Ach, du bist's. Alter! Erschreck mich nicht so!",
+    "2": "Trotzdem stimmt mit diesem Krankenhaus ernsthaft etwas nicht. Da war niemand, was?"
+   },
+   "ISAMU_2F2": {
+    "0": "Echt? Hier stimmt definitiv etwas nicht!"
+   },
+   "ISAMU_2FNO": {
+    "0": "Echt? Oh ... du meinst <NAME2N 3>."
+   },
+   "ISAMU_2F3": {
+    "0": "*seufz* Ich hatte mich so darauf gefreut, mit Yuko abzuhängen.",
+    "1": "Mann, was ist bloß mit diesem Krankenhaus los? Das ist ja ein Spukhaus.",
+    "2": "Hast du den Keller gesehen? Alter! Als würden sie da unten irgendein Monster erschaffen.",
+    "3": "Wenn ich nur daran denke, werde ich ... !",
+    "4": "Ey, Mann ... Ich muss mal kurz pinkeln.",
+    "5": "<NAME2N 3> ist in der Lobby, oder? Dann treffen wir uns dort. Bis gleich!"
+   },
+   "RECHIAKI_1F": {
+    "0": "Hör mal, wegen dieses Magazins ...",
+    "1": "Da ist ein Sonderbericht über diese Gruppe namens „Ring von Gaea“.",
+    "2": "Ihr Anführer, Hikawa ... Den habe ich schon mal gesehen!",
+    "3": "Das ist schon eine Weile her, und er war mit Yuko zusammen.",
+    "4": "Er ist unheimlich. Laut der Schrift von Miroku wird die Welt „vom Chaos verschlungen“.",
+    "5": "Ich bezweifle stark, dass etwas passiert, aber ich mache mir Sorgen um Yuko und dieses Krankenhaus ...",
+    "6": "Ach ja. Als ich <NAME2N 2> von alledem erzählt habe, wollte er sich noch einmal umsehen.",
+    "7": "Das hat er mir gegeben. Sieh es dir an."
+   },
+   "LUSI_2F2": {
+    "0": "Solltest du dich nicht beeilen? Der Countdown läuft schon."
+   },
+   "LUSI_2F3": {
+    "0": "Es ist fast so weit. Das Chaos wird bald hier sein ..."
+   }
+  },
+  "fld/f/f015/f015.bf.msg": {
+   "GIMIC01_NO": {
+    "0": "> Die Tür wurde unverschlossen zurückgelassen ..."
+   },
+   "F015_SINEN06_YES01": {
+    "0": "Forneus ist da, also können wir unmöglich raus ..."
+   },
+   "F015_SINEN06_YES02": {
+    "0": "Hey! War es eine lustige Stadt?"
+   },
+   "F015_SINEN07": {
+    "1": "Er ist fast so stark wie ich. Glaube ich ..."
+   },
+   "F015_SINEN12": {
+    "0": "Hä ...? Du fragst, wo wir sind?",
+    "1": "Natürlich im Keller des <COLOR 1>Shinjuku-Eisei-Krankenhauses<COLOR 0>."
+   },
+   "F015_SINEN14": {
+    "1": "Selbst wenn wir rauskönnten, gibt es überall solche Dämonen!",
+    "2": "Wir können uns nur verstecken und vor Angst zittern!"
+   }
+  },
+  "fld/f/f016/f016.bf.msg": {
+   "PIXIE7": {
+    "0": "Deckt mich! Los, los!"
+   },
+   "PIXIE7_2": {
+    "0": "Das ist er, was? Wir müssen ihn nur rauswerfen, oder? Überlasst das uns!"
+   },
+   "HI_PIXIE": {
+    "0": "Irgendwann müssen wir alle sterben! Ich will es nur für dich beschleunigen!"
+   },
+   "SAIKAI_2": {
+    "0": "Du willst zum Kommunikationsturm? Meine Schwestern machen dir das Leben schwer, was ...?"
+   },
+   "SAIKAI_3": {
+    "0": "Na gut! Ich helfe dir durchzukommen, ganz einfach!"
+   },
+   "EREA_3_NPC": {
+    "0": "Ich habe die Pixies beobachtet und etwas bemerkt ...",
+    "1": "Anscheinend haben sie zwei „Formationen“, wenn sie sich verstecken.",
+    "2": "Von hier aus sieht eine Formation aus wie ein X.",
+    "3": "Und die andere sieht aus wie ein Kreuz."
+   },
+   "PIX_MES_DOOR": {
+    "0": "Die Tür ist verschlossen ... Ist das das Werk meiner Freundinnen da drin?",
+    "1": "Wenn du auf die Baustelle willst, gibt es einen Eingang auf der Harajuku-Seite."
+   },
+   "LUS_01": {
+    "0": "> Bei der Bank steht jemand ..."
+   },
+   "LUS_02": {
+    "1": "Ein <COLOR 1>menschliches Mädchen<COLOR 0> ist jetzt im Mantra-Hauptquartier."
+   },
+   "LUS_03": {
+    "0": "Ja, ich weiß, mein junger Herr.",
+    "1": "Ich glaube, es ist dieselbe junge Dame, die im Krankenhaus war."
+   },
+   "LUS_04": {
+    "0": "Ich frage mich, ob sie darüber nachdenkt, ein Prinzip zu entwickeln.",
+    "1": "Das interessiert mich wirklich sehr."
+   },
+   "LUS_05": {
+    "0": "Mich auch, mein junger Herr.",
+    "1": "In Ikebukuro wird bald wieder viel los sein."
+   },
+   "END_HIPIKU2": {
+    "0": "Wir werden dich nie vergessen!"
+   }
+  },
+  "fld/f/f017/f017.bf.msg": {
+   "F017_SINEN_04": {
+    "0": "Hey, hast du schon gehört?"
+   },
+   "F017_SINEN_07": {
+    "1": "Worüber hast du dich mit diesem Menschen unterhalten?"
+   },
+   "F017_DEVIL01_SEL": {
+    "0": "Klingt miau-nderbar.",
+    "1": "Klingt übel."
+   },
+   "F017_DEVIL01_03": {
+    "0": "Miau! Miau! Das war großartig! Jetzt muss ich meinen Teil der Abmachung einhalten."
+   },
+   "F017_DEVIL02_01": {
+    "1": "Lebst du dein Dämonenleben in vollen Zügen aus? Wie wär's mit einem Drink?"
+   },
+   "F017_DEVIL02_02": {
+    "0": "> Ein Glas „Megido-Schnaps“ trinken?"
+   },
+   "F017_DEVIL02_SEL": {
+    "0": "Prost.",
+    "1": "Ich passe."
+   },
+   "F017_DEVIL02_NO": {
+    "0": "Tse, tse, tse. Noch ein Kind ..."
+   },
+   "F017_DEVIL02_YES2": {
+    "0": "Nicht schlecht, Mann."
+   },
+   "F017_DEVIL02_03": {
+    "1": "Lebst du dein Dämonenleben in vollen Zügen aus?"
+   },
+   "F017_DEVIL_03": {
+    "0": "Wir Dämonen führen oft Krieg gegeneinander um Magatsuhi.",
+    "1": "Erst recht, wenn unsere Prinzipien voneinander abweichen."
+   },
+   "F017_SINEN_08": {
+    "0": "Ich habe gehört, die Organisation in Ginza hat einen sehr klugen Anführer.",
+    "1": "Und außerdem ... ist er ein Mensch!"
+   },
+   "F017_DEVIL_05_02_SEL": {
+    "0": "Ja, ich habe ihn gesehen.",
+    "1": "Forneus? Wer ist das?"
+   },
+   "F017_SINEN_10_SEL": {
+    "0": "Ja, ich glaube schon.",
+    "1": "N-Nein, M-mein Herr."
+   },
+   "F017_SINEN_11": {
+    "0": "Was ist hier los?",
+    "1": "Erst ein menschliches Mädchen und jetzt ein neuer Dämon. Was kommt als Nächstes?!"
+   }
+  },
+  "fld/f/f020/f020.bf.msg": {
+   "SECOND_ENT": {
+    "0": "> Aus dem Loch kommt Licht.",
+    "1": "> Die Hand darüber halten?"
+   },
+   "CUBE_GARD02": {
+    "0": "Wie kannst du es wagen?! Du bist erledigt!!"
+   },
+   "CUBE_GARD03": {
+    "0": "> Du hast den Dämonenwächter besiegt."
+   },
+   "HIJIRI01": {
+    "0": "Diese Kuppel ist nur Tarnung; das eigentliche Ziel liegt unten.",
+    "1": "Du hast diesen rotierenden Raum gesehen, oder? Ich kümmere mich wie immer darum.",
+    "2": "Du würdest auch gehen, wenn ich es dir verbieten würde, oder? ... Ja, das habe ich mir gedacht."
+   },
+   "HEISHI02": {
+    "0": "*kicher* Versuch gar nicht erst, dich zu wehren ..."
+   },
+   "HEISHI_KARI": {
+    "0": "> Du hast den Dämonenwächter besiegt."
+   },
+   "HEISHI_KARI02": {
+    "0": "> Du hast die Dämonenwächter besiegt."
+   },
+   "TERMINAL": {
+    "0": "> Mit dem Altar verbinden?"
+   },
+   "BERI01_SEL": {
+    "0": "Wenn du meinst.",
+    "1": "Ich rühre mich nicht."
+   },
+   "BOSS01_WIN": {
+    "0": "> Du hast Beiji-Weng besiegt!"
+   },
+   "BOSS03": {
+    "0": "So, du bist also hier ...",
+    "1": "Ich bin Ose ... einer der gefallenen Engel und ein mächtiger Krieger von Nihilo.",
+    "2": "Kommandant Hikawa befindet sich in dem Raum hinter mir."
+   },
+   "BOSS04": {
+    "1": "Nur über meine Leiche kommst du hinein. Ich warne dich ... Ich wurde noch nie besiegt!"
+   },
+   "BOSS05": {
+    "0": "Mach dich bereit für deine Reise ins Vergessen!"
+   },
+   "BOSS03_WIN": {
+    "0": "> Du hast Legion besiegt!"
+   },
+   "SYOKERA01": {
+    "0": "> Du siehst den <COLOR 1>Roten Kila<COLOR 0> vor dir."
+   },
+   "SYOKERA03": {
+    "0": "> Du siehst den <COLOR 1>Weißen Kila<COLOR 0> vor dir."
+   },
+   "KIUN_SYS_WIN": {
+    "0": "> Du hast Kaiwan besiegt."
+   },
+   "KIUN_SYS_WIN_NG": {
+    "0": "> Es gibt keinen Kila."
+   },
+   "F20_AREA01_MOBAHN1": {
+    "2": "Dämonen, die nur an Macht glauben, sind hier nicht erlaubt!"
+   }
+  },
+  "fld/f/f021/f021.bf.msg": {
+   "F21_AREA1_NPC1": {
+    "0": "Hä?",
+    "1": "Wenn du hier drin bist, heißt das, dass wir jetzt rauskönnen?"
+   },
+   "F21_AREA1_NPC2": {
+    "0": "Wenn du diesen Weg nimmst, erreichst du Akasaka und Sannou."
+   },
+   "F21_AREA1_NPC3": {
+    "0": "Ich habe gehört, dieser Hikawa schickt Magatsuhi nach Akasaka."
+   },
+   "F21_AREA2_NPC1": {
+    "0": "Anscheinend wird dieser Hikawa der Herrscher der Welt. Cool, was?"
+   },
+   "F21_AREA2_NPC2": {
+    "0": "Mir ist egal, wer der Anführer ist ...",
+    "1": "Ich will nur die neueste Ausgabe von Ayakashi Monthly lesen!!"
+   },
+   "F21_AREA2_NPC3": {
+    "0": "Kann man diesem Hikawa trauen?",
+    "1": "Was meinst du?"
+   },
+   "F21_AREA4_NPC1": {
+    "0": "Vorsicht vor steilen Hängen!",
+    "1": "Du rutschst bis ganz nach unten und dann ... PATSCH."
+   },
+   "F21_AREA6_NPC1": {
+    "0": "Ich habe gehört, die durch Magatsuhi beschworenen Götter sind gar keine echten Götter ...",
+    "1": "Heißt das, es sind Dämonen?"
+   },
+   "F21_AREA6_NPC2": {
+    "0": "> Keine Antwort ... Es ist nur irgendein betrunkener Trottel."
+   }
+  },
+  "fld/f/f022/f022.bf.msg": {
+   "F22_AREA1_NPC1": {
+    "0": "Willst du auch nach Ikebukuro?",
+    "1": "Ich würde an deiner Stelle umkehren.",
+    "2": "Weiter vorn versperrt ein verrückter Hund den Weg. Er ist ein richtiger Raufbold!"
+   },
+   "F22_AREA1_NPC2": {
+    "0": "Hey! Hast du diesen riesigen Hund gesehen?"
+   },
+   "F22_AREA1_NPC2_YES": {
+    "0": "Dieser Hund ... Vielleicht bewacht er die Mantra ... Oder er hetzt einfach gern Leute."
+   },
+   "F22_AREA1_NPC2_NO": {
+    "0": "Wenn du dich dort vorn umsiehst, wirst du ihn sehen. Pass auf, dass er dich nicht frisst. Er ist eine echte Plage, dieser Köter!"
+   },
+   "F22_AREA3_KEL2": {
+    "0": "> Ein wilder Hund versperrt den Weg!"
+   }
+  },
+  "fld/f/f023/f023.bf.msg": {
+   "F023_DEVIL_TARM_01_HATEN": {
+    "0": "Entscheide dich endlich ..."
+   }
+  },
+  "fld/f/f041/f041.bf.msg": {
+   "F041_AREA9_SINEN_KAMARA__4": {
+    "3": "Lass dich nicht von ihm überrumpeln!"
+   },
+   "F041_DR_SEL": {
+    "0": "Sehr gern.",
+    "1": "Sorry, aber ich brauche deine Hilfe."
+   }
+  },
+  "fld/f/f042/f042.bf.msg": {
+   "F042_DR_SEL": {
+    "0": "Sehr gern.",
+    "1": "Sorry, aber ich brauche deine Hilfe."
+   },
+   "F042_AKUMA_SEL": {
+    "0": "Klar, warum nicht?",
+    "1": "Nee, lieber nicht."
+   }
+  }
+ },
+ "options": {
+  "what happened?": "Was ist passiert?",
+  "what's a rinzo?": "Was ist ein Rinzo?",
+  "of course i do.": "Klar glaube ich dir.",
+  "you're too whiny.": "Du jammerst zu viel.",
+  "a bright future.": "Eine strahlende Zukunft.",
+  "a dark future.": "Eine düstere Zukunft.",
+  "maybe later.": "Vielleicht später.",
+  "i know.": "Ich weiß es.",
+  "i dunno.": "Keine Ahnung.",
+  "i killed him.": "Ich habe ihn getötet.",
+  "actually, yeah.": "Ja, eigentlich schon.",
+  "not really.": "Eigentlich nicht.",
+  "of course.": "Natürlich.",
+  "of course not.": "Natürlich nicht.",
+  "no comment.": "Kein Kommentar.",
+  "i didn't know.": "Das wusste ich nicht.",
+  "i beat 'em.": "Ich habe sie besiegt.",
+  "sure, go ahead.": "Klar, nur zu.",
+  "no thanks.": "Nein danke.",
+  "go ahead.": "Nur zu.",
+  "no, you may not.": "Nein, das darfst du nicht.",
+  "don't flatter yourself.": "Bilde dir nichts ein.",
+  "no, you should bow down.": "Nein, du solltest dich verbeugen.",
+  "hell, no!": "Verdammt, nein!",
+  "no, only you think that way.": "Nein, das denkst nur du.",
+  "round and round, doe-see-doe!": "Rund und rund, do-si-do!",
+  "uh, no.": "Äh, nein.",
+  "innocent!": "Unschuldig!",
+  "you're right. they don't matter.": "Stimmt. Sie sind egal.",
+  "no, i'm the designated driver.": "Nein, ich fahre.",
+  "take it with you.": "Mitnehmen.",
+  "take with you.": "Mitnehmen.",
+  "huh? wha?": "Hä? Was?",
+  "who cares?": "Wen interessiert's?",
+  "yeah, \"pwetty\" wierd.": "Ja, „ziemlich“ komisch.",
+  "it would end all fighting.": "Dann gäbe es keine Kämpfe mehr.",
+  "people talk with their fists.": "Leute reden mit den Fäusten.",
+  "no, thinking is good.": "Nein, Denken ist gut.",
+  "we should care for others.": "Wir sollten uns um andere kümmern.",
+  "i don't know.": "Ich weiß nicht.",
+  "that's what i always say.": "Das sage ich immer.",
+  "no, absolutely not.": "Nein, auf keinen Fall.",
+  "absolutely not.": "Auf keinen Fall.",
+  "no, you shouldn't.": "Nein, solltest du nicht.",
+  "yes, they're evil.": "Ja, sie sind böse.",
+  "no, they're not evil.": "Nein, sie sind nicht böse.",
+  "they're not evil.": "Sie sind nicht böse.",
+  "yes, it's okay.": "Ja, das ist in Ordnung.",
+  "no, it's wrong.": "Nein, das ist falsch.",
+  "it's wrong.": "Das ist falsch.",
+  "others are more important.": "Andere sind wichtiger.",
+  "yeah, i'm hot-blooded!": "Ja, ich bin heißblütig!",
+  "no, i'm as cold as ice.": "Nein, ich bin eiskalt.",
+  "it's all their fault.": "Es ist ganz ihre Schuld.",
+  "it's not their fault.": "Es ist nicht ihre Schuld.",
+  "yeah, it has worth.": "Ja, es hat Wert.",
+  "of course they do.": "Natürlich verdienen sie es.",
+  "yeah, of course!": "Ja, natürlich!",
+  "i'm out of practice.": "Ich bin aus der Übung.",
+  "i'm sure it's the right thing.": "Ich bin sicher, es ist richtig.",
+  "actually, i have no idea.": "Ehrlich gesagt, keine Ahnung.",
+  "er, that's a minor detail.": "Äh, das ist eine Nebensache."
+ },
+ "elfcode": {
+  "nospace": "Nicht genug Speicherplatz vorhanden.\nZum Speichern dieses Spiels werden\nmindestens 171 KB benötigt.",
+  "overwrite": "Wenn du speicherst, werden die\nbisherigen Daten überschrieben.\nBist du sicher?",
+  "bootnocard": "Keine Memory Card (8 MB) (für PlayStation®2)\nin MEMORY-CARD-Steckplatz 1 eingelegt.\nZum Speichern brauchst du eine\nMemory Card (8 MB) (für PlayStation®2)\nmit mindestens 171 KB freiem Speicher.\nTrotzdem starten?",
+  "bootnospace": "Nicht genug Speicherplatz auf der\nMemory Card (8 MB) (für PlayStation®2)\nin MEMORY-CARD-Steckplatz 1.\nZum Speichern brauchst du eine\nMemory Card (8 MB) (für PlayStation®2)\nmit mindestens 171 KB freiem Speicher.\nTrotzdem starten?",
+  "noname": "- kein Name -"
+ },
+ "short": {
+  "Medical Center (Erdgeschoss)": "Medical Center (EG)",
+  "Medical Center (1. Etage)": "Medical Center (1. OG)",
+  "Untergrund-Einkaufszentrum (B1)": "Untergrund-Mall (B1)",
+  "Untergrund-Einkaufszentrum (B2)": "Untergrund-Mall (B2)",
+  "Higashi-Ikebukuro Station": "Higashi-Ikebukuro Stat.",
+  "Yoyogi National Gymnasium": "Yoyogi Nat. Gymnasium",
+  "Gefängnis von Kabukicho": "Kabukicho-Gefängnis",
+  "Museum für westliche Kunst": "Museum f. westl. Kunst",
+  "Verteidigungsministerium": "Verteidigungsmin.",
+  "Zugang zum Untergrund-Einkaufszentrum": "Zugang Untergr.-Mall",
+  "Leiter hinaufklettern": "Leiter hoch",
+  "Leiter hinunterklettern": "Leiter runter"
+ },
+ "labels": {
+  "RACE": "RASSE",
+  "NAME": "NAME",
+  "LV": "LV",
+  ":Show/hide symbol help": ":Symbolhilfe an/aus",
+  ":Status": ":Status",
+  "Rank Up / Rank Down": "Rang hoch / runter",
+  "Registered:": "Registriert:",
+  "Sort": "Sort.",
+  "Change Page": "Seite wechseln",
+  "Money:": "Geld:",
+  "Status": "Status",
+  "VIEW MODE": "ANSICHT",
+  "Register": "Alle reg.",
+  "All": "",
+  "Registered data": "Registrierte Daten",
+  "Current status": "Aktueller Status",
+  "MAIN MENU": "HAUPTMENÜ",
+  "Select": "Wählen",
+  "Delete": "Löschen",
+  "Full": "",
+  "Name": "Name",
+  "DEMON1": "DÄMON1",
+  "DEMON2": "DÄMON2",
+  "Fusion OK": "OK",
+  "Fusion X": "N/A",
+  "Zoom in/out": "Zoom +/-",
+  "Reset position": "Zurücksetzen",
+  "First": "Vorn.",
+  "Last": "Nachn."
+ },
+ "screens": {
+  "title/att_font.tmx": [
+   "Grafiken, Figuren und Handlung,",
+   "wie sie in diesem Spiel zu sehen sind,",
+   "sind rein fiktiv.",
+   "Jede Ähnlichkeit mit lebenden",
+   "oder toten Personen ist zufällig.",
+   "Die hier geäußerten Ansichten sind",
+   "nicht zwingend die von Atlus USA",
+   "oder seinen Mitarbeitern."
+  ]
+ },
+ "rows": {
+  "battle_de:LADY_QUESTION_DE|LADY_QUESTION_L0052": "Ohne Gesetz gibt es kein Leben.",
+  "battle_de:LADY_QUESTION_DE|LADY_QUESTION_L0053": "Dämonen sollen ihr Ding machen.",
+  "battle_de:LADY_QUESTION_DE|LADY_QUESTION_L0049": "Die Schwachen sind nicht schuld.",
+  "battle_de:BEAST_QUESTION_DE|BEAST_QUESTION_L0051": "Nein, sie geben sich Mühe.",
+  "battle_de:BEAST_QUESTION_DE|BEAST_QUESTION_L0055": "Nein, sie geben sich Mühe.",
+  "battle_de:BEAST_QUESTION_DE|BEAST_QUESTION_L0082": "Ich sehe Schönheit, keine Bestie.",
+  "battle_de:GENTLE_QUESTION_DE|GENTLE_QUESTION_L0102": "Ich bin sicher, es ist richtig.",
+  "battle_de:GENTLE_QUESTION_DE|GENTLE_QUESTION_L0103": "Ehrlich gesagt, keine Ahnung.",
+  "battle_de:LORD_QUESTION_DE|LORD_QUESTION_L0030": "Ich werde zum wilden Kind!",
+  "battle_de:LORD_QUESTION_DE|LORD_QUESTION_L0031": "Es macht mich schläfrig ...",
+  "e026_de:E026_DE|F026_L0066": "Dafür gibt's einen Tritt in den Arsch.",
+  "e026_de:E026_DE|F026_L0083": "Ich habe sie zerstückelt.",
+  "e039_de:E039_DE|F039_L0001": "<COLOR 1>Bishamontens Gegenstand<COLOR 0> zeigen.",
+  "e655_de:E655_DE|E655_L0005": "Ich wollte nach Hijiri sehen.",
+  "e747_de:E747_DE|E747_L0007": "Klingt nach schlechtem Tausch.",
+  "e043m_de:E043M_DE|F043_L0011": "Sui-Ki im Vortex bezwungen",
+  "e043m_de:E043M_DE|F043_L0012": "Fuu-Ki im Vortex bezwungen",
+  "e043m_de:E043M_DE|F043_L0016": "Ongyo-Ki im Vortex bezwungen",
+  "e043m_de:E043M_DE|F043_L0017": "Mara im Vortex bezwungen",
+  "e043m_de:E043M_DE|F043_L0018": "Schwarzer Frost bezwungen",
+  "e025_de:E025_DE|f025_ESCAPE_MAN2_073": "Grabende Manikin-Stimme",
+  "common_de:DATSKILLHELP_DE|DATSKILLHELP_L0278": "Verst.: Schaden bei allen Gegnern. \nKann Statuseffekte verursachen<AF_DEL> \n(Verwirrung/Panik/Schlaf)",
+  "common_de:DATHEARTSHELP_DE|DATHEARTSHELP_L0012": "Verleiht Statuseffekt-Schutz-Skills.\n<material=\"MsgFont2\">Stark: Körperlich<material=\"MsgFont0\"> <material=\"MsgFont1\">Schwach: Feuer/Eis",
+  "battle_de:LORD_FLOW_DE|LORD_FLOW_L0133": "Ich bin kein feilschender Witzbold vom Markt! Ich senke den Preis nicht!",
+  "battle_de:LORD_FLOW_DE|LORD_FLOW_L0174": "Ich, Augen und Ohren des Königs, kehre nach Asgard zurück.",
+  "battle_de:LORD_FLOW_DE|LORD_FLOW_L0213": "Um der kommenden Götter willen kehre ich zurück, woher ich kam.",
+  "battle_de:HEROINE_FLOW_DE|HEROINE_FLOW_L0059": "> <V 0> hat die Beherrschung nicht verloren.",
+  "battle_de:THING_FLOW_DE|THING_FLOW_L0072": "> <V 0> sendet dem anderen <V 0> seltsame Laute.",
+  "common_de:DDS3CONFIGHELP_DE|DDS3CONFIGHELP_L0001": "Die letzte Auswahl wird zuerst angewählt.\nNur im KÄMPFEN-Menü im Kampf.",
+  "common_de:DDS3CONFIGHELP_DE|DDS3CONFIGHELP_L0002": "Deine letzte Aktion wird mehrfach wiederholt,\nwenn im Kampf „Auto“ gewählt wird."
+ }
+}

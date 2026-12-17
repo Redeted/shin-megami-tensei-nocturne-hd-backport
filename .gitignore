@@ -1,0 +1,77 @@
+# Whitelist: everything is ignored unless it is listed below.
+# Never publish game files (ISOs, extracted scripts, text or audio, the work/ folder) or the notes/progress files.
+/*
+
+!/.gitignore
+!/README.md
+!/DEVELOPMENT.md
+!/LICENSE
+!/requirements.txt
+!/backport.py
+
+# tools
+!/tools/
+/tools/*
+!/tools/bmdbin.py
+!/tools/buildlang.py
+!/tools/cfgdiff.py
+!/tools/charmap.py
+!/tools/dds3.py
+!/tools/decomp_all.py
+!/tools/dump_all_text.py
+!/tools/elfbmd.py
+!/tools/elfcheck.py
+!/tools/elfcode.py
+!/tools/elfext.py
+!/tools/elfpack.py
+!/tools/elfpatch.py
+!/tools/elfrecords.py
+!/tools/elftext.py
+!/tools/fitcheck.py
+!/tools/fnt.py
+!/tools/fontbuild.py
+!/tools/fontgen.py
+!/tools/hd2ps2.py
+!/tools/inherit.py
+!/tools/isopatch.py
+!/tools/langtext.py
+!/tools/lbpack.py
+!/tools/leftovers.py
+!/tools/merciful.py
+!/tools/movie.py
+!/tools/msgmatch.py
+!/tools/paths.py
+!/tools/sdfix.py
+!/tools/tables.py
+!/tools/tmxtext.py
+!/tools/voice.py
+!/tools/voicehook.py
+!/tools/voicepack.py
+
+# hand-made text for each language (HD rows rewritten to fit, and lines HD has no text for)
+!/tools/lang/
+/tools/lang/*
+!/tools/lang/es.json
+!/tools/lang/de.json
+!/tools/lang/fr.json
+!/tools/lang/it.json
+
+# ADPCM encoder: source only (backport.py builds it with Go)
+!/tools/adpcmenc/
+/tools/adpcmenc/*
+!/tools/adpcmenc/adpcmenc.go
+!/tools/adpcmenc/go.mod
+
+# language-neutral maps (ids and addresses only, no game text)
+!/data/
+/data/*
+!/data/table_map.json
+!/data/elf_tables.json
+!/data/dialog_map.json
+!/data/page_map.json
+!/data/font_slots.json
+!/data/voice/
+/data/voice/*
+!/data/voice/ids.json
+!/data/voice/inventory.json
+!/data/voice/overwrite.json
